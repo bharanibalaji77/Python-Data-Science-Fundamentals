@@ -53,6 +53,4 @@ The main objective is to develop basic Python programming skills and understand 
 This module helped me strengthen my Python programming fundamentals and develop an understanding of Data Science concepts through practical implementation.
 
 
-**Bharani Balaji**
 
-**Internship Module:** Python & Data Science Fundamentals
